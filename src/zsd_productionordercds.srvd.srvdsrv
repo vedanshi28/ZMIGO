@@ -1,0 +1,14 @@
+@EndUserText.label: 'cds for production order'
+define service ZSD_Productionordercds {
+  expose ZI_GI_ProdOrder               as ProdOrder;
+  expose ZI_GR_PURORDER                as PurchaseOrder;
+  expose ZCDS_PRODORDERDETAILS         as ProdOrderDetails;
+  expose ZI_GR_PRODORDERITEM           as ProdOrderItems;
+  expose ZCDS_BatchVH                  as BatchVH;
+  expose ZI_BATCH_CHARACTERS           as BatchCharacteristics;
+  expose ZI_PRODUCTVH                  as ProductVH;
+  expose I_ProductPlantStdVH           as ProductPlantVH;
+  expose I_StorageLocationStdVH        as StorageLocationVH;
+  expose I_ProductStorageLocationBasic as ProductStorageLocationVH;
+  expose ZI_PURCHREQ                   as PurchaseRequisitionVH;
+}
